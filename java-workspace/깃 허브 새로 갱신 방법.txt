@@ -1,0 +1,11 @@
+1. 현재 변경되거나 수정된 파일 확인
+ git status 
+
+2. git 에 파일 추가
+git add .
+
+3. 로컬 저장소에 기록
+git commit -m "  메세지 작성  "
+
+4. 원격저장소에 업로드
+git push

@@ -1,0 +1,72 @@
+[자바 메서드 및 키워드 요약 자료 - TXT 버전]
+
+1. 반환 타입 (Return Types)
+────────────────────────────────────────────
+타입             설명                         예시 메서드
+────────────────────────────────────────────
+void            반환 없음                    void greet()
+int             정수 반환                    int add(int a, int b)
+double          실수 반환                    double getPI()
+String          문자열 반환                  String getName()
+boolean         true/false 반환              boolean isAdult(int age)
+char            문자 반환                    char getGrade()
+long            큰 정수 반환                 long getPopulation()
+float           소수 반환 (float형)          float getAverage()
+int[]           정수 배열 반환               int[] getScores()
+List<String>    문자열 리스트 반환           List<String> getNames()
+
+------------------------------------------------------------
+
+2. 메서드 키워드 및 제어 구문
+────────────────────────────────────────────
+키워드          설명                         예시
+────────────────────────────────────────────
+return          값 반환 또는 종료            return 5;
+break           반복문 또는 switch 탈출       break;
+continue        반복 건너뛰고 다음 반복        continue;
+if              조건문 시작                  if (x > 10) { }
+else if         추가 조건                    else if (x > 5) { }
+else            나머지 경우                  else { }
+for             반복문                       for (int i=0; i<5; i++) { }
+while           조건 반복문                  while (x < 5) { }
+do while        최소 1번 실행 반복문          do { } while(x < 5);
+switch          다중 조건 분기                switch (grade) { case 'A': ... }
+case            switch 분기 조건              case 1: ...
+default         switch 기본값                 default: ...
+
+------------------------------------------------------------
+
+3. 주요 클래스 및 메서드
+────────────────────────────────────────────
+클래스          설명                         자주 쓰는 메서드
+────────────────────────────────────────────
+Scanner         사용자 입력 처리              nextInt(), nextLine(), nextDouble()
+String          문자열 처리                   length(), charAt(), substring(), equals()
+Math            수학 함수                     max(), min(), sqrt(), random()
+ArrayList       가변 배열                     add(), get(), remove(), size(), contains()
+Arrays          배열 유틸리티 도구            sort(), toString(), copyOf(), equals()
+System          시스템 입출력                 System.out.println(), System.in
+Collections     리스트 정렬/처리 도구          sort(), reverse(), shuffle()
+
+------------------------------------------------------------
+
+4. 자주 사용하는 기타 키워드
+────────────────────────────────────────────
+키워드          설명                         예시
+────────────────────────────────────────────
+this            현재 객체 참조                this.name = name;
+super           부모 클래스 참조              super.toString();
+static          클래스 소속 변수/메서드        static int count;
+final           변경 불가능 변수/상수          final int MAX = 100;
+public          외부 접근 가능 지정자           public void show()
+private         클래스 내부에서만 접근          private int age;
+protected       같은 패키지 또는 자식 클래스     protected String title;
+new             객체 생성                     new Scanner(System.in);
+null            참조 없음                     String s = null;
+class           클래스 정의                    public class Car { ... }
+interface       인터페이스 정의                interface Drawable { }
+
+------------------------------------------------------------
+
+※ 복사하여 학습 노트나 문서에 붙여넣어도 줄맞춤 유지됩니다.
+※ 필요시 PDF, Word 등 다른 형식도 요청해주세요!
